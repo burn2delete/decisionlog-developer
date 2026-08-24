@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decision-log",
+  "version": "0.1.0",
+  "description": "Record approved decisions, retrieve the current decision, and explain provenance and supersession through Decision Log.",
+  "author": {
+    "name": "Decision Log",
+    "url": "https://www.decisionlog.ai"
+  },
+  "homepage": "https://www.decisionlog.ai/docs",
+  "repository": "https://github.com/burn2delete/decisionlog-developer",
+  "license": "Apache-2.0",
+  "keywords": ["decisions", "provenance", "supersession", "mcp", "agent-skills"]
+}

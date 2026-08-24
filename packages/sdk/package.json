@@ -1,0 +1,19 @@
+{
+  "name": "@decision-log/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK for the Decision Log REST API",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/burn2delete/decisionlog-developer.git", "directory": "packages/sdk" },
+  "homepage": "https://www.decisionlog.ai/docs/api"
+}
