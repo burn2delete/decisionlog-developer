@@ -35,7 +35,7 @@ export class DecisionLogClient {
     this.apiKey = options.apiKey;
     this.fetchImpl = options.fetch ?? globalThis.fetch;
     const url = new URL(this.baseUrl);
-    if (url.protocol !== "https:" && !["localhost", "127.0.0.1", "::1"].includes(url.hostname)) {
+    if (url.protocol !== "https:" && !["localhost", "127.0.0.1", "[::1]"].includes(url.hostname)) {
       throw new TypeError("Decision Log credentials may only be sent over HTTPS or to localhost");
     }
   }
